@@ -121,6 +121,12 @@ Environment variable names follow the token id: `<PREFIX>_LIGHT_<TOKEN>`, `<PREF
 
 The generated Tailwind config safelists the `dark` class so the `.dark` token block survives Tailwind's purge in applications that only add the class at runtime.
 
+### Brand colours
+
+The Tailwind config exposes the brand colours as `schemavaults-brand-blue` and `schemavaults-brand-red`, opacity modifiers included (`bg-schemavaults-brand-blue/10`, `border-schemavaults-brand-red/40`).
+
+Outside of Tailwind, for inline styles and SVG attributes, `getSchemaVaultsBrandColor("schemavaults-brand-blue")` and `brandColors` return the plain CSS value (`var(--schemavaults-brand-blue)`). A hand-written Tailwind config should use `brandTailwindColors` instead: Tailwind silently emits no rule for `bg-x/10` when the colour is a bare `var()`.
+
 ### Chart colours
 
 `globals.css` defines a categorical palette for charts: `--chart-1` … `--chart-8` for series, in slot order, and `--chart-other` for the de-emphasis grey (a folded "Other" tail, an overflow bucket, a series past the palette). The Tailwind config exposes them as the `chart-1` … `chart-8` and `chart-other` colours (`fill-chart-2`, `stroke-chart-1`, `bg-chart-other/40`).

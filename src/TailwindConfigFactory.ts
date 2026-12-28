@@ -1,6 +1,6 @@
 import type { Config as TailwindConfig } from "tailwindcss";
 import { componentColors } from "./component_colors";
-import { brandColors } from "./brand_colors";
+import { brandTailwindColors } from "./brand_colors";
 import { chartColors } from "./chart_colors";
 import { sidebarColors } from "./sidebar_colors";
 import DefaultOrgScope from "./DefaultOrgScope"; // @schemavaults organization is default
@@ -136,7 +136,7 @@ export class SchemaVaultsTailwindConfigFactory
   }
 
   protected get brandColors(): ThemeValue {
-    return brandColors;
+    return brandTailwindColors;
   }
 
   protected get chartColors(): ThemeValue {
