@@ -6,7 +6,7 @@ export {
 export { default as withSchemaVaultsTailwindTheme } from "./withSchemaVaultsTailwindTheme";
 
 export type { SchemaVaultsBrandColor } from "./brand_colors";
-export { getSchemaVaultsBrandColor, brandColors } from "./brand_colors";
+export { getSchemaVaultsBrandColor, brandColors, brandTailwindColors } from "./brand_colors";
 
 export { chartColors, CHART_SERIES_SLOT_COUNT } from "./chart_colors";
 
